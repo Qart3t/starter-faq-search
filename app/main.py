@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from fastapi import FastAPI
-from pydantic import BaseModel
+from pydantic import BaseModel, Field, field_validator
 
 from app.search import FaqSearch
 
@@ -14,45 +14,19 @@ FAQ_PATH = Path(__file__).resolve().parent.parent / "data" / "faq.json"
 
 app = FastAPI(title="FAQ Search")
 
-
 class SearchRequest(BaseModel):
-    query: str
-    top_k: int = 3
+    query: str = Field(max_length=1000)
+    top_k: int = Field(default=3, ge=1, le=20)
 
+    @field_validator("query")
+    @classmethod
+    def validate_query(cls, value: str) -> str:
+        value = value.strip()
 
-def load_faq() -> list[dict]:
-    return json.loads(FAQ_PATH.read_text(encoding="utf-8"))
+        if not value:
+            raise ValueError("query cannot be empty")
 
-
-engine: FaqSearch | None = None
-
-
-@app.on_event("startup")
-def startup() -> None:
-    global engine
-    # TODO: czy przygotowanie embeddingów powinno dziać się tutaj? Uzasadnij w README.
-    engine = FaqSearch(load_faq())
-
-"""Cienka warstwa HTTP nad FaqSearch. Zostawiona celowo prawie pusta."""
-
-from __future__ import annotations
-
-import json
-from pathlib import Path
-
-from fastapi import FastAPI
-from pydantic import BaseModel
-
-from app.search import FaqSearch
-
-FAQ_PATH = Path(__file__).resolve().parent.parent / "data" / "faq.json"
-
-app = FastAPI(title="FAQ Search")
-
-
-class SearchRequest(BaseModel):
-    query: str
-    top_k: int = 3
+        return value
 
 
 def load_faq() -> list[dict]:
