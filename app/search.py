@@ -34,8 +34,8 @@ class FaqSearch:
         if not entries:
             raise ValueError("entries cannot be empty")
 
-        if not 0.0 <= threshold <= 1.0:
-            raise ValueError("threshold must be between 0.0 and 1.0")
+        if not -1.0 <= threshold <= 1.0:
+            raise ValueError("threshold must be between -1.0 and 1.0")
 
         required_fields = {"id", "question", "answer"}
 
