@@ -1,0 +1,98 @@
+{
+  "best_threshold": 0.65,
+  "correct": 12,
+  "total": 12,
+  "positive_hits": 8,
+  "refusals_ok": 4,
+  "predictions": [
+    {
+      "query": "nie pamietam hasla do konta firmowego",
+      "expected_ids": [
+        1,
+        2
+      ],
+      "top_id": 1,
+      "top_score": 0.769228458404541
+    },
+    {
+      "query": "jak zamowic nowy toner",
+      "expected_ids": [
+        8
+      ],
+      "top_id": 8,
+      "top_score": 0.8831312656402588
+    },
+    {
+      "query": "kiedy wymieniacie laptopy na nowe",
+      "expected_ids": [
+        9
+      ],
+      "top_id": 9,
+      "top_score": 0.6756212711334229
+    },
+    {
+      "query": "dostalem podejrzana wiadomosc z prosba o dane",
+      "expected_ids": [
+        17
+      ],
+      "top_id": 17,
+      "top_score": 0.7722666263580322
+    },
+    {
+      "query": "chce podlaczyc drugi ekran do laptopa",
+      "expected_ids": [
+        12
+      ],
+      "top_id": 12,
+      "top_score": 0.7236542105674744
+    },
+    {
+      "query": "jak dlugo czekam na reakcje helpdesku",
+      "expected_ids": [
+        22
+      ],
+      "top_id": 22,
+      "top_score": 0.76659095287323
+    },
+    {
+      "query": "zgubilem telefon z aplikacja authenticator",
+      "expected_ids": [
+        5
+      ],
+      "top_id": 5,
+      "top_score": 0.812994122505188
+    },
+    {
+      "query": "jak zarezerwowac sale na spotkanie",
+      "expected_ids": [
+        31
+      ],
+      "top_id": 31,
+      "top_score": 0.6589390635490417
+    },
+    {
+      "query": "ile dni urlopu wypoczynkowego mi przysluguje",
+      "expected_ids": null,
+      "top_id": 16,
+      "top_score": 0.6360764503479004
+    },
+    {
+      "query": "jaki jest przepis na zurek staropolski",
+      "expected_ids": null,
+      "top_id": 8,
+      "top_score": 0.3376557230949402
+    },
+    {
+      "query": "gdzie jest najblizsza stacja benzynowa",
+      "expected_ids": null,
+      "top_id": 15,
+      "top_score": 0.38373804092407227
+    },
+    {
+      "query": "czy moge przyjsc do biura z psem",
+      "expected_ids": null,
+      "top_id": 27,
+      "top_score": 0.37428030371665955
+    }
+  ]
+}
