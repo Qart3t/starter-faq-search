@@ -22,7 +22,7 @@ from sentence_transformers import SentenceTransformer
 
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
-THRESHOLD = 0.50
+THRESHOLD = 0.65
 
 
 class FaqSearch:
