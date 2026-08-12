@@ -1,0 +1,67 @@
+[
+  {
+    "query": "nie pamietam hasla do konta firmowego",
+    "expected_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "query": "jak zamowic nowy toner",
+    "expected_ids": [
+      8
+    ]
+  },
+  {
+    "query": "kiedy wymieniacie laptopy na nowe",
+    "expected_ids": [
+      9
+    ]
+  },
+  {
+    "query": "dostalem podejrzana wiadomosc z prosba o dane",
+    "expected_ids": [
+      17
+    ]
+  },
+  {
+    "query": "chce podlaczyc drugi ekran do laptopa",
+    "expected_ids": [
+      12
+    ]
+  },
+  {
+    "query": "jak dlugo czekam na reakcje helpdesku",
+    "expected_ids": [
+      22
+    ]
+  },
+  {
+    "query": "zgubilem telefon z aplikacja authenticator",
+    "expected_ids": [
+      5
+    ]
+  },
+  {
+    "query": "jak zarezerwowac sale na spotkanie",
+    "expected_ids": [
+      31
+    ]
+  },
+  {
+    "query": "ile dni urlopu wypoczynkowego mi przysluguje",
+    "expected_ids": null
+  },
+  {
+    "query": "jaki jest przepis na zurek staropolski",
+    "expected_ids": null
+  },
+  {
+    "query": "gdzie jest najblizsza stacja benzynowa",
+    "expected_ids": null
+  },
+  {
+    "query": "czy moge przyjsc do biura z psem",
+    "expected_ids": null
+  }
+]

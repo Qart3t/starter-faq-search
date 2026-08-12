@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "question": "Jak zresetować hasło do konta firmowego?",
+    "answer": "Wejdź na intranet.firma.pl/haslo, podaj swój adres służbowy i kliknij „Wyślij link\". Link jest ważny 30 minut. Jeśli nie przyjdzie, sprawdź folder spam."
+  },
+  {
+    "id": 2,
+    "question": "Zapomniałem hasła do VPN, co teraz?",
+    "answer": "Hasło do VPN jest to samo co do konta firmowego. Zresetuj je na intranet.firma.pl/haslo, a potem połącz się ponownie — klient VPN poprosi o nowe hasło."
+  },
+  {
+    "id": 3,
+    "question": "Ile znaków musi mieć hasło?",
+    "answer": "Minimum 12 znaków, w tym jedna wielka litera, jedna cyfra i jeden znak specjalny. Nie może powtarzać żadnego z pięciu poprzednich haseł."
+  },
+  {
+    "id": 4,
+    "question": "Jak włączyć dwuetapowe uwierzytelnianie?",
+    "answer": "W panelu konta wybierz Bezpieczeństwo → 2FA i zeskanuj kod QR aplikacją Authenticator. Zapisz kody zapasowe w bezpiecznym miejscu — nie da się ich odzyskać."
+  },
+  {
+    "id": 5,
+    "question": "Zgubiłem telefon z aplikacją do 2FA.",
+    "answer": "Zgłoś to natychmiast na helpdesk@firma.pl albo pod numer 22 000 11 22. Dostęp zostanie zablokowany, a Ty otrzymasz jednorazowy kod do ponownej konfiguracji na nowym urządzeniu."
+  },
+  {
+    "id": 6,
+    "question": "Jak podłączyć się do drukarki na drugim piętrze?",
+    "answer": "Drukarki dodają się automatycznie po połączeniu z siecią FIRMA-CORP. Jeśli nie widzisz urządzenia, wybierz Dodaj drukarkę → drukarka sieciowa i wpisz PRINT-P2."
+  },
+  {
+    "id": 7,
+    "question": "Drukarka wyrzuca puste strony.",
+    "answer": "Najczęściej to zaschnięta głowica albo pusty toner z zablokowanym czujnikiem. Wyjmij i włóż toner ponownie, wydrukuj stronę testową, a jeśli nie pomoże — zgłoś numer urządzenia na helpdesk."
+  },
+  {
+    "id": 8,
+    "question": "Jak zamówić nowy toner?",
+    "answer": "Toner zamawia się przez formularz w intranecie: Zasoby → Materiały eksploatacyjne. Podaj numer drukarki z naklejki na obudowie. Dostawa zwykle 2 dni robocze."
+  },
+  {
+    "id": 9,
+    "question": "Kiedy dostanę nowy laptop?",
+    "answer": "Sprzęt wymieniamy po 4 latach od daty zakupu albo wcześniej, jeśli serwis uzna naprawę za nieopłacalną. Datę zakupu swojego laptopa sprawdzisz w intranecie w zakładce Mój sprzęt."
+  },
+  {
+    "id": 10,
+    "question": "Laptop bardzo się nagrzewa i głośno pracuje.",
+    "answer": "Zwykle to zapchane wentylatory. Zgłoś sprzęt do czyszczenia przez helpdesk — to zajmuje około godziny i można to zrobić na miejscu. Nie zasłaniaj wlotów powietrza pod obudową."
+  },
+  {
+    "id": 11,
+    "question": "Czy mogę pracować na własnym komputerze?",
+    "answer": "Nie. Dostęp do systemów firmowych mają wyłącznie urządzenia z firmowej listy, z szyfrowanym dyskiem i aktualnym oprogramowaniem antywirusowym."
+  },
+  {
+    "id": 12,
+    "question": "Jak podłączyć drugi monitor?",
+    "answer": "Użyj kabla HDMI albo USB-C ze stacji dokującej. Jeśli obraz się nie pojawia, sprawdź w ustawieniach ekranu, czy monitor jest wykryty, i przełącz tryb wyświetlania skrótem Win+P."
+  },
+  {
+    "id": 13,
+    "question": "Nie mam dostępu do dysku współdzielonego zespołu.",
+    "answer": "Dostępy do dysków nadaje przełożony. Poproś go o zgłoszenie wniosku w intranecie: Uprawnienia → Nowy wniosek. Nadanie dostępu trwa do jednego dnia roboczego."
+  },
+  {
+    "id": 14,
+    "question": "Jak odzyskać przypadkowo usunięty plik z dysku współdzielonego?",
+    "answer": "Kopie zapasowe trzymamy 30 dni. Napisz na helpdesk@firma.pl, podaj pełną ścieżkę do pliku i przybliżoną datę usunięcia."
+  },
+  {
+    "id": 15,
+    "question": "Ile miejsca mam na skrzynce pocztowej?",
+    "answer": "Standardowo 50 GB. Po przekroczeniu 90% dostaniesz ostrzeżenie mailem. Limit można zwiększyć na wniosek przełożonego."
+  },
+  {
+    "id": 16,
+    "question": "Jak ustawić autoresponder na urlop?",
+    "answer": "W kliencie pocztowym wybierz Ustawienia → Automatyczne odpowiedzi, ustaw zakres dat i treść. Pamiętaj, żeby podać osobę zastępującą i jej adres."
+  },
+  {
+    "id": 17,
+    "question": "Dostałem podejrzanego maila z prośbą o dane.",
+    "answer": "Nie klikaj w linki i nie odpowiadaj. Przekaż wiadomość na phishing@firma.pl jako załącznik, a potem ją usuń. Jeśli już kliknąłeś — zadzwoń na helpdesk natychmiast."
+  },
+  {
+    "id": 18,
+    "question": "Czy mogę używać prywatnego dysku w chmurze do plików służbowych?",
+    "answer": "Nie. Dane firmowe trzymamy wyłącznie na dysku współdzielonym lub w firmowym OneDrive. Prywatne konta są zablokowane przez politykę bezpieczeństwa."
+  },
+  {
+    "id": 19,
+    "question": "Jak dostać dostęp do Jiry?",
+    "answer": "Dostęp do Jiry nadaje właściciel projektu. Wskaż w zgłoszeniu, do których projektów potrzebujesz wejścia i w jakiej roli — czytającej czy edytującej."
+  },
+  {
+    "id": 20,
+    "question": "Zapomniałem hasła do Jiry.",
+    "answer": "Jira korzysta z logowania firmowego SSO — nie ma osobnego hasła. Jeśli logowanie nie działa, sprawdź najpierw, czy możesz się zalogować do intranetu."
+  },
+  {
+    "id": 21,
+    "question": "Jak zgłosić awarię poza godzinami pracy?",
+    "answer": "Dyżur techniczny działa w dni robocze 7:00–19:00. Poza tymi godzinami zgłoszenia krytyczne przyjmuje numer alarmowy 22 000 11 99 — pozostałe trafią do kolejki na następny dzień."
+  },
+  {
+    "id": 22,
+    "question": "Jaki jest czas reakcji helpdesku?",
+    "answer": "Zgłoszenia krytyczne — 1 godzina. Wysokie — 4 godziny. Standardowe — 1 dzień roboczy. Niskie — 3 dni robocze. Priorytet nadaje helpdesk na podstawie opisu."
+  },
+  {
+    "id": 23,
+    "question": "Jak sprawdzić status mojego zgłoszenia?",
+    "answer": "Każde zgłoszenie ma numer w formacie HD-XXXXX, wysyłany mailem po założeniu. Status podejrzysz w intranecie: Helpdesk → Moje zgłoszenia."
+  },
+  {
+    "id": 24,
+    "question": "Chcę zainstalować program, którego nie ma na liście.",
+    "answer": "Wypełnij wniosek o oprogramowanie w intranecie i dołącz uzasadnienie biznesowe. Wniosek opiniuje bezpieczeństwo IT, decyzja zwykle w 5 dni roboczych."
+  },
+  {
+    "id": 25,
+    "question": "Czy mogę mieć uprawnienia administratora na swoim laptopie?",
+    "answer": "Nie na stałe. Możesz dostać podniesione uprawnienia na 8 godzin przez narzędzie Podnieś uprawnienia — każde użycie jest logowane."
+  },
+  {
+    "id": 26,
+    "question": "Jak podłączyć telefon służbowy do poczty?",
+    "answer": "Zainstaluj firmowy profil z intranetu, a potem dodaj konto pocztowe typu Exchange. Telefon musi mieć włączony PIN i szyfrowanie, inaczej profil się nie zainstaluje."
+  },
+  {
+    "id": 27,
+    "question": "Zmieniam stanowisko — co z moimi dostępami?",
+    "answer": "Przy zmianie stanowiska dostępy są przeglądane od zera. Stary przełożony zamyka niepotrzebne uprawnienia, nowy wnioskuje o brakujące. Nic nie przenosi się automatycznie."
+  },
+  {
+    "id": 28,
+    "question": "Odchodzę z firmy, co muszę zrobić ze sprzętem?",
+    "answer": "Sprzęt zdaje się w ostatnim dniu pracy w pokoju 108 razem z akcesoriami i kablem zasilającym. Dane osobiste skopiuj wcześniej — po zdaniu dysk jest kasowany."
+  },
+  {
+    "id": 29,
+    "question": "Jak połączyć się z siecią Wi-Fi dla gości?",
+    "answer": "Sieć FIRMA-GUEST nie wymaga hasła, ale wymaga akceptacji regulaminu w przeglądarce. Nie ma z niej dostępu do systemów wewnętrznych ani do drukarek."
+  },
+  {
+    "id": 30,
+    "question": "Wi-Fi ciągle się rozłącza w sali konferencyjnej.",
+    "answer": "W dużych salach zdarza się przeciążenie punktu dostępowego. Zgłoś nazwę sali na helpdesk — dołożymy access point. Na spotkania krytyczne używaj kabla."
+  },
+  {
+    "id": 31,
+    "question": "Jak zarezerwować salę konferencyjną?",
+    "answer": "Salę rezerwuje się w kalendarzu, dodając ją jako zasób do spotkania. Rezerwacja przepada, jeśli nikt nie potwierdzi obecności w ciągu 10 minut od startu."
+  },
+  {
+    "id": 32,
+    "question": "Kamera nie działa na spotkaniu online.",
+    "answer": "Sprawdź, czy inna aplikacja nie zajmuje kamery, i czy przełącznik prywatności na obudowie nie jest zasunięty. Potem w ustawieniach aplikacji wybierz właściwe urządzenie z listy."
+  },
+  {
+    "id": 33,
+    "question": "Nie słyszę nikogo na spotkaniu.",
+    "answer": "W ustawieniach dźwięku sprawdź, czy wyjście jest ustawione na słuchawki, a nie na wyłączony monitor. Przetestuj urządzenie przyciskiem Test dźwięku przed spotkaniem."
+  },
+  {
+    "id": 34,
+    "question": "Jak zgłosić potrzebę szkolenia z narzędzi IT?",
+    "answer": "Szkolenia zbieramy raz na kwartał. Wpisz temat w formularzu Rozwój → Zapotrzebowanie na szkolenie. Przy pięciu zgłoszeniach z tego samego tematu uruchamiamy grupę."
+  },
+  {
+    "id": 35,
+    "question": "Gdzie znajdę instrukcję do systemu kadrowego?",
+    "answer": "Instrukcje są w intranecie w zakładce Baza wiedzy → Systemy kadrowe. Jeśli czegoś brakuje, napisz na helpdesk — dopiszemy do bazy."
+  },
+  {
+    "id": 36,
+    "question": "Jak długo trzymacie logi z mojego komputera?",
+    "answer": "Logi systemowe przechowujemy 90 dni, logi dostępu do systemów 12 miesięcy. Dostęp do nich ma wyłącznie bezpieczeństwo IT i tylko na uzasadniony wniosek."
+  },
+  {
+    "id": 37,
+    "question": "Czy mogę zabrać laptop służbowy na wakacje za granicę?",
+    "answer": "Tak, ale zgłoś to wcześniej na helpdesk. Poza Unią Europejską włączamy dodatkową weryfikację logowania, a w niektórych krajach dostęp jest domyślnie zablokowany."
+  },
+  {
+    "id": 38,
+    "question": "Ekran laptopa pękł, co robić?",
+    "answer": "Uszkodzenia mechaniczne zgłasza się przez helpdesk z opisem okoliczności. Naprawa idzie do serwisu producenta, na czas naprawy dostajesz sprzęt zastępczy z puli."
+  },
+  {
+    "id": 39,
+    "question": "Jak zmienić język interfejsu w systemie?",
+    "answer": "W ustawieniach systemu wybierz Czas i język → Język wyświetlania. Zmiana wymaga wylogowania. Uwaga: systemy firmowe pozostaną w języku ustawionym po stronie serwera."
+  },
+  {
+    "id": 40,
+    "question": "Nie mogę zalogować się do intranetu, konto jest zablokowane.",
+    "answer": "Konto blokuje się po pięciu nieudanych próbach na 15 minut. Jeśli po tym czasie nadal nie działa, zadzwoń na helpdesk — blokada mogła zostać nałożona przez bezpieczeństwo IT."
+  }
+]
