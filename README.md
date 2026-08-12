@@ -91,3 +91,64 @@ Wyglądu. Nie ma frontendu i nie chcemy frontendu. Nie oceniamy też liczby comm
 ## Pytania
 
 Jeśli coś jest niejasne — pytaj mailem, odpisujemy tego samego dnia. Pytanie zadane przed rozpoczęciem nie jest minusem. Milczące zgadywanie, co mieliśmy na myśli, bywa.
+
+## Uruchomienie
+
+Aplikacja:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+Testy:
+
+```bash
+python -m pytest
+```
+
+## Odpowiedzi na pytania 
+
+- jaki próg przyjąłeś i **skąd go wziąłeś** — zgadłeś, sprawdziłeś na próbkach, policzyłeś rozkład podobieństw?
+
+Przyjąłem threshold 0.65. Wartość została dobrana na podstawie grid searchu przeprowadzonego na przygotowanych próbkach testowych. 
+Pełne wyniki eksperymentu znajdują się w pliku all_thresholds.txt, natomiast najlepszy wynik został zapisany w threshold_tuning.json.
+
+
+- co się psuje, gdy jest za wysoki, a co gdy za niski, i który z tych dwóch błędów jest w tym zastosowaniu gorszy;
+
+
+Threshold określa minimalne podobieństwo cosine similarity między pytaniem użytkownika a wpisami FAQ. 
+Zbyt wysoki próg zwiększa liczbę false negative - system odrzuca poprawne, ale nieidealne dopasowania. 
+Zbyt niski zwiększa false positive - system zwraca odpowiedzi niezwiązane z pytaniem.
+
+W tym przypadku gorszy jest false positive, ponieważ błędna, ale wiarygodnie brzmiąca odpowiedź może skłonić pracownika do wykonania niewłaściwego działania. 
+Może to prowadzić nie tylko do straty czasu, ale też do kolejnych problemów wynikających z zastosowania błędnej instrukcji. 
+Dlatego bezpieczniej jest czasem zwrócić „nie wiem” i skierować użytkownika do innego źródła informacji niż podać odpowiedź, do której system nie ma wystarczającego poziomu pewności.
+
+
+- dlaczego dobieranie progu na tym samym zbiorze, na którym Cię potem sprawdzamy, jest metodologicznie podejrzane — i co byś zrobił, mając realny projekt zamiast zadania na 90 minut.
+
+Dobieranie progu na tym samym zbiorze, na którym później oceniamy rozwiązanie, może prowadzić do overfittingu i zbyt optymistycznej oceny jakości. 
+Nie mamy wtedy pewności, że dobrany threshold będzie działał równie dobrze na nowych danych.
+W realnym projekcie rozdzieliłbym dane na zbiory train, validation i test. Zbiór validation służyłby do strojenia hiperparametrów, 
+takich jak threshold, natomiast test zostałby użyty dopiero na końcu do niezależnej oceny finalnego rozwiązania.
+
+
+- czy przygotowanie embeddingów powinno dziać się tutaj (startup)?
+
+W tym projekcie przygotowanie embeddingów przy starcie aplikacji ma sens, ponieważ baza FAQ jest mała i stała. Dzięki temu nie liczymy embeddingów przy każdym zapytaniu, tylko raz podczas startupu.
+
+Przy takim rozmiarze danych można też rozważyć zapis embeddingów do lokalnego pliku. W większym systemie z dużą i dynamiczną bazą lepszym rozwiązaniem byłaby baza wektorowa, np. Qdrant, która ułatwia szybkie wyszukiwanie i aktualizację danych.
+
+- wybór zadania dodatkowego
+
+Wybrałem opcję C metodą eliminacji. Opcja A miała w tym projekcie ograniczony sens, ponieważ na dostarczonym zbiorze udało się już osiągnąć 100% poprawnych odpowiedzi, a dalsze strojenie mogłoby prowadzić głównie do dopasowywania rozwiązania do małej liczby próbek. Opcja B jest wartościowa, ale przy tak małym projekcie część elementów wdrożeniowych byłaby na tym etapie nadmiarowa. Opcję C uznałem za najbardziej praktyczną, ponieważ można ją szybko zweryfikować testami, a jednocześnie realnie poprawia odporność API na błędne lub nietypowe dane wejściowe.
+
+
+- gdzie pomogło AI, a gdzie się pomyliło
+
+AI wykorzystałem głównie do konsultowania decyzji projektowych, review implementacji FaqSearch, przygotowania podejścia do strojenia thresholda, walidacji API oraz organizacji testów i commitów. Kod uruchamiałem i weryfikowałem lokalnie, a ostateczne decyzje podejmowałem na podstawie wyników testów i eksperymentów.
+
+W kilku miejscach sugestie AI wymagały korekty. Przykładem była początkowa propozycja ograniczenia thresholda do zakresu `[0, 1]`, która kolidowała ze skryptem tuningowym wykorzystującym `-1` do wyłączenia filtrowania. Problem wykryłem podczas uruchamiania kodu i poprawiłem implementację.
+
+AI wykorzystałem również do poprawiania formatowania i języka README, tak aby opisy decyzji projektowych były krótsze, bardziej czytelne i precyzyjne. Treść merytoryczna wynikała z mojej implementacji i wyników eksperymentów, a model pomagał głównie w jej uporządkowaniu i redakcji.

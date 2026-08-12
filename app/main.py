@@ -39,9 +39,7 @@ engine: FaqSearch | None = None
 @app.on_event("startup")
 def startup() -> None:
     global engine
-    # TODO: czy przygotowanie embeddingów powinno dziać się tutaj? Uzasadnij w README.
     engine = FaqSearch(load_faq())
-
 
 @app.post("/search")
 def search(req: SearchRequest) -> dict:
